@@ -1,0 +1,15 @@
+{
+  "type": "user",
+  "label": "mcp-server-free",
+  "description": "MCP Server for cryptocurrency data (free tier)",
+  "role": "assistant",
+  "toolUse": true,
+  "mcpServers": {
+    "mcp-server": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "disabled": false,
+      "alwaysAllow": []
+    }
+  }
+}

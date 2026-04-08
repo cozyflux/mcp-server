@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mcp-server": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "/path/to/mcp-server",
+      "env": {
+        "NODE_ENV": "production",
+        "COINGECKO_API_KEY": "your-api-key-here"
+      }
+    }
+  }
+}

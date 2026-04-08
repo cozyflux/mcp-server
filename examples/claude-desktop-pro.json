@@ -1,0 +1,27 @@
+{
+  "type": "user",
+  "label": "mcp-server-pro",
+  "description": "MCP Server for cryptocurrency data (pro tier with premium APIs)",
+  "role": "assistant",
+  "toolUse": true,
+  "mcpServers": {
+    "mcp-server": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "disabled": false,
+      "alwaysAllow": [
+        "get_price",
+        "get_market_data",
+        "get_wallet_balance",
+        "get_yield_farming",
+        "get_risk",
+        "get_fear_greed"
+      ],
+      "env": {
+        "COINGECKO_API_KEY": "your-api-key-here",
+        "SOLANA_RPC_URL": "https://api.mainnet-beta.solana.com",
+        "NEWS_API_KEY": "your-news-api-key-here"
+      }
+    }
+  }
+}
